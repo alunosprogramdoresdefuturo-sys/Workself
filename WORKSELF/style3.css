@@ -1,0 +1,111 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #0a1f44; /* azul escuro */
+  color: #fff;
+  height: 100vh;
+  overflow: hidden; /* Evita barras de rolagem desnecessárias */
+}
+
+/* Container principal */
+.container {
+  display: flex;
+  height: 100vh; /* Garante que o container ocupe a altura total da tela */
+  width: 100vw;  /* Garante a largura total da tela */
+}
+
+/* Seção identidade */
+.identity-section {
+  flex: 1;
+  background-color: #0a1f44;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px;
+}
+
+.identity-section .back {
+  color: #fff;
+  text-decoration: none;
+  margin-bottom: 20px;
+  font-size: 0.9rem;
+}
+
+.identity-section h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.identity-section p {
+  margin-bottom: 20px;
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+label {
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+}
+
+select {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+/* Botão circular */
+.circle-btn {
+  margin-top: 20px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #007bff;
+  color: #fff;
+  font-size: 1.2rem;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Centraliza a seta dentro do círculo */
+  transition: background 0.3s;
+}
+
+.circle-btn:hover {
+  background-color: #0056b3;
+}
+
+/* Seção workspace (Metade Direita) */
+.workspace-section {
+  flex: 1; /* Ocupa os outros 50% do espaço */
+  height: 100%;
+  overflow: hidden; /* Garante que a imagem não transborde */
+}
+
+.workspace-section img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Faz a imagem preencher o espaço sem distorcer */
+  object-position: center; /* Mantém o centro da imagem visível */
+}
+
+a.back {
+  color: #fff;
+  text-decoration: none;
+  margin-bottom: 20px;
+  opacity: 0.7;
+}
+a.back:hover {
+  opacity: 1;
+}

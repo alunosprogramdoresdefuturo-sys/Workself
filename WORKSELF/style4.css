@@ -1,0 +1,147 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #0a1f44;
+}
+
+.navbar .logo {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+/* Elemento Principal */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #0a1f44; /* azul escuro */
+  color: #fff;
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;   /* Alinha o conteúdo verticalmente */
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  width: 90%;
+  max-width: 900px;
+  display: flex;
+  flex-direction: column;   /* Garante que Título -> Cards -> Botões fiquem um embaixo do outro */
+  align-items: center;
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+/* Seção dos Cards */
+.cards {
+  display: flex;
+  justify-content: space-around;
+  gap: 30px;
+  margin-bottom: 40px;
+  width: 100%;
+}
+
+.card {
+  background-color: #1c2e5a;
+  border-radius: 12px;
+  padding: 20px;
+  flex: 1;
+  display: flex;            /* Coloca a imagem ao lado do texto */
+  align-items: center; 
+  gap: 20px;           
+  text-align: left;    
+}
+
+.card img {
+  width: 130px;        
+  height: 130px;       
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;           /* Impede que a imagem seja esmagada */
+}
+
+.card-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.salary {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.years {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+/* Área dos Botões (Fica embaixo de tudo, mas mantém os botões lado a lado) */
+.botoes-container {
+  display: flex;
+  flex-direction: row;      /* Garante os botões lado a lado */
+  justify-content: center; 
+  gap: 20px;               
+  margin-top: 20px;        
+  width: 100%;             
+}
+
+/* Botão CTA */
+.cta {
+  background-color: #007bff;
+  border: none;
+  padding: 14px 28px;
+  color: #fff;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;    /* Remove o sublinhado padrão de link */
+  transition: background 0.3s;
+  display: inline-block;
+}
+
+.cta:hover {
+  background-color: #0056b3;
+}
+
+/* Responsividade para Celulares */
+@media (max-width: 768px) {
+  .cards {
+    flex-direction: column;
+  }
+  .card {
+    flex-direction: column;
+    text-align: center;
+  }
+  .card img {
+    width: 100%;
+    height: 200px;
+  }
+}
